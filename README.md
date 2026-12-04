@@ -48,7 +48,7 @@ Logistička regresija ima najviši CV AUC na oba skupa.
 |---|---|
 | ![](figures/learning_curve_supp.png) | ![](figures/learning_curve_abide.png) |
 
-Točnost na treniranju je 1.0, a na validaciji oko 0.65, što upućuje na prenaučenost.
+Razlika između točnosti na treniranju (1.0) i validaciji (oko 0.65) očekivana je jer je značajki puno više nego ispitanika. Moguća poboljšanja su odabir značajki i jača regularizacija.
 
 ## Pokretanje
 
